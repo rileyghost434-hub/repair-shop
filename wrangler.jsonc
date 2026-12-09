@@ -1,8 +1,0 @@
-{
-  "name": "repair-shop",
-  "main": "src/index.js",
-  "compatibility_date": "2026-01-01",
-  "vars": {
-    "ADMIN_PASSWORD": "ChangeMe123!"
-  }
-}
