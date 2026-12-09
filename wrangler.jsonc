@@ -1,15 +1,12 @@
 {
+  {
   "name": "repair-shop",
   "main": "src/index.js",
   "compatibility_date": "2026-01-01",
   "vars": {
-    "ADMIN_PASSWORD": "ConnectTech123!"
-  },
-  "d1_databases": [
-    {
-      "binding": "DB",
-      "database_name": "connecttechsolution",
-      "database_id": "YOUR_DATABASE_ID_HERE"
+    "ADMIN_PASSWORD": "ChangeMe123!"
+  }
+}
     }
   ]
 }
