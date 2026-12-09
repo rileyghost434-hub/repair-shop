@@ -10,7 +10,7 @@
     "dev:node": "nodemon --config nodemon-rest.json",
     "dev:node:graphql": "nodemon --config nodemon-graphql.json",
     "start": "npm run build && node ./dist/index.js",
-    "deploy": "wrangler publish --minify",
+    "deploy": "wrangler publish",
     "d1:reset": "rimraf .wrangler/state/d1/DB.sqlite3 && wrangler d1 execute d1-template --local --file ./src/infra/repository/d1/migrations/0000_init.sql",
     "test": "node --no-warnings --experimental-vm-modules node_modules/jest/bin/jest.js --verbose",
     "test:watch": "npm run test -- --watch"
