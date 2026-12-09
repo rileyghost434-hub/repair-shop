@@ -1,4 +1,4 @@
-(
+CREATE TABLE IF NOT EXISTS repairs(
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   client_name TEXT NOT NULL,
   client_phone TEXT NOT NULL,
